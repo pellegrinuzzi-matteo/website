@@ -15,12 +15,12 @@
 <div class="layout">
   <aside>
     <div>
-      <p class="name"><a href="/">Matteo<br>Pellegrinuzzi</a></p>
+      <p class="name"><a href="/">Matteo <br>Pellegrinuzzi</a></p>
       <p class="role">Photographer · Director of photography · Colourist<br>Paris</p>
     </div>
     <nav aria-label="Main">
       <ol>
-        <li><a href="/work/" aria-current="page"><span class="n">01</span>Work</a></li>
+        <li><a href="/work/"><span class="n">01</span>Work</a></li>
         <li><a href="/services/grading/"><span class="n">02</span>Services</a></li>
         <li><a href="/about/"><span class="n">03</span>About</a></li>
         <li><a href="/contact/"><span class="n">04</span>Contact</a></li>
@@ -30,34 +30,50 @@
   </aside>
 
   <main>
-    <section>
-      <h1>Matteo Pellegrinuzzi</h1>
-      <p class="lead">[Placeholder: two-line introduction. Photographer, director of photography and colourist based in Paris.]</p>
-      <p class="placeholder-note">Placeholder: short bio paragraph, 2–3 lines.</p>
+    <section class="hero">
+      <figure class="hero-img">
+        <img src="/assets/work/cnrs/_MAT4070.jpg" width="2000" height="1331" alt="A child wearing an EEG sensor net during a CNRS research session">
+        <figcaption><a href="/work/cnrs/">CNRS · Reportage →</a></figcaption>
+      </figure>
+      <div class="hero-text">
+        <h1>Photography,<br>film <em>&amp;</em> colour.</h1>
+        <div>
+          <p class="lead">[Placeholder: two-line introduction. Photographer, director of photography and colourist based in Paris.]</p>
+          <p class="placeholder-note" style="margin-top:16px">Placeholder: short bio paragraph, 2–3 lines.</p>
+        </div>
+      </div>
     </section>
 
     <section>
       <div class="sec-head"><h2>Selected work</h2><a class="mono" href="/work/">All work →</a></div>
-      <div class="roll">
+      <div class="roll pair">
+        <a class="frame" href="/work/cnrs/">
+          <span class="num">01</span><div class="img photo"><img src="/assets/work/cnrs/thumb/_MAT4054.jpg" width="1000" height="666" alt="" loading="lazy"></div>
+          <span class="cap"><b>CNRS</b>Reportage · Commissioned</span>
+        </a>
         <a class="frame" href="/work/mother-in-prison/">
-          <span class="num">01</span><div class="img warm">Placeholder image</div>
+          <span class="num">02</span><div class="img warm">Placeholder image</div>
           <span class="cap"><b>Be mother in prison</b>2013–2019 · Photo essay</span>
         </a>
         <a class="frame" href="/work/the-bronx-la-villette/">
-          <span class="num">02</span><div class="img">Placeholder image</div>
+          <span class="num">03</span><div class="img">Placeholder image</div>
           <span class="cap"><b>The Bronx – La Villette</b>2015–2024 · Photobook</span>
         </a>
         <a class="frame" href="/work/theatre/">
-          <span class="num">03</span><div class="img cool">Placeholder image</div>
+          <span class="num">04</span><div class="img cool">Placeholder image</div>
           <span class="cap"><b>Theatre</b>Performance recording · Video mapping</span>
         </a>
       </div>
     </section>
 
     <section>
-      <div class="sec-head"><h2>Contact</h2></div>
-      <p class="lead">[Placeholder: call to action, e.g. "Tell me about your project."]</p>
-      <a class="btn-line" href="/contact/">Request a quote →</a>
+      <div class="cta">
+        <div>
+          <p class="mono kicker">Contact</p>
+          <h2>[Placeholder: “Tell me about your project.”]</h2>
+        </div>
+        <a class="btn-line" href="/contact/">Request a quote →</a>
+      </div>
     </section>
 
     <footer class="mono"><span>© Matteo Pellegrinuzzi · Studio Pellegrinuzzi</span><span>Paris</span></footer>
