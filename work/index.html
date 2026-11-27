@@ -7,28 +7,22 @@
 <meta name="description" content="Selected work: documentary, reportage, editorial, television, theatre and colour.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
-<div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<div class="layout">
-  <aside>
-    <div>
-      <p class="name"><a href="/">Matteo <br>Pellegrinuzzi</a></p>
-      <p class="role">Photographer · Director of photography · Colourist<br>Paris</p>
-    </div>
-    <nav aria-label="Main">
-      <ol>
-        <li><a href="/work/" aria-current="page"><span class="n">01</span>Work</a></li>
-        <li><a href="/services/grading/"><span class="n">02</span>Services</a></li>
-        <li><a href="/about/"><span class="n">03</span>About</a></li>
-        <li><a href="/contact/"><span class="n">04</span>Contact</a></li>
-      </ol>
+<header class="site-header">
+  <div class="hd">
+    <a class="logo" href="/">Matteo Pellegrinuzzi<small>Photo · Film · Colour</small></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><b>Menu</b></button>
+    <nav id="site-nav" aria-label="Main">
+      <a href="/work/" aria-current="page">Work</a>
+      <a href="/services/grading/">Services</a>
+      <a href="/about/">About</a>
+      <a class="nav-cta" href="/contact/">Contact</a>
     </nav>
-    <div class="foot mono">Studio Pellegrinuzzi<br>Paris · Available</div>
-  </aside>
-
+  </div>
+</header>
   <main>
     <section>
       <div class="sec-head"><h1>Work</h1><span class="mono">Index</span></div>
@@ -39,51 +33,62 @@
       </div>
       <div class="roll" id="index">
         <a class="frame" data-media="photo" href="/work/cnrs/">
-          <span class="num">01</span><div class="img photo"><img src="/assets/work/cnrs/thumb/_MAT4054.jpg" width="1000" height="666" alt="" loading="lazy"></div>
+          <div class="img photo"><img src="/assets/work/cnrs/thumb/_MAT4054.jpg" width="1000" height="666" alt="" loading="lazy"></div>
           <span class="cap"><b>CNRS</b>Reportage · Commissioned</span>
         </a>
         <a class="frame" data-media="photo" href="/work/mother-in-prison/">
-          <span class="num">02</span><div class="img warm">Placeholder image</div>
+          <div class="img warm">Placeholder image</div>
           <span class="cap"><b>Be mother in prison</b>2013–2019 · Photo essay</span>
         </a>
         <a class="frame" data-media="photo" href="/work/the-bronx-la-villette/">
-          <span class="num">03</span><div class="img">Placeholder image</div>
+          <div class="img">Placeholder image</div>
           <span class="cap"><b>The Bronx – La Villette</b>2015–2024 · Photobook</span>
         </a>
         <a class="frame" data-media="photo" href="/work/dancing-in-emilia/">
-          <span class="num">04</span><div class="img cool">Placeholder image</div>
+          <div class="img cool">Placeholder image</div>
           <span class="cap"><b>Dancing in Emilia</b>2013 · Reportage</span>
         </a>
         <a class="frame" data-media="photo video" href="/work/theatre/">
-          <span class="num">05</span><div class="img">Placeholder image</div>
+          <div class="img">Placeholder image</div>
           <span class="cap"><b>Theatre</b>Photo · Performance recording</span>
         </a>
         <a class="frame" data-media="video" href="/work/reset/">
-          <span class="num">06</span><div class="img warm">Placeholder image</div>
+          <div class="img warm">Placeholder image</div>
           <span class="cap"><b>RESET</b>2026 · Documentary</span>
         </a>
         <a class="frame" data-media="video" href="/work/rare-but-real/">
-          <span class="num">07</span><div class="img cool">Placeholder image</div>
+          <div class="img cool">Placeholder image</div>
           <span class="cap"><b>Rare but Real</b>2026 · Documentary</span>
         </a>
         <div class="frame" data-media="photo">
-          <span class="num">08</span><div class="img">Placeholder image</div>
+          <div class="img">Placeholder image</div>
           <span class="cap"><b>Six Nations Summer Series</b>Photo · 2024–2026</span>
         </div>
         <div class="frame" data-media="photo">
-          <span class="num">09</span><div class="img warm">Placeholder image</div>
+          <div class="img warm">Placeholder image</div>
           <span class="cap"><b>Editorial &amp; reportage</b>Photo · Commissions</span>
         </div>
         <div class="frame" data-media="video">
-          <span class="num">10</span><div class="img cool">Placeholder image</div>
+          <div class="img cool">Placeholder image</div>
           <span class="cap"><b>Advertising &amp; short films</b>Video · DoP &amp; colour</span>
         </div>
       </div>
     </section>
 
-    <footer class="mono"><span>© Matteo Pellegrinuzzi · Studio Pellegrinuzzi</span><span>Paris</span></footer>
   </main>
-</div>
+<footer class="site-footer">
+  <div class="ft">
+    <div class="ft-cta">
+      <p class="ft-big">Let’s work<br>together.</p>
+      <a class="btn btn-light" href="/contact/">Get in touch →</a>
+    </div>
+    <div class="ft-meta">
+      <span>© Matteo Pellegrinuzzi · Studio Pellegrinuzzi</span>
+      <span>Paris</span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/site.js" defer></script>
 <script>
   (function () {
     var bar = document.querySelector('.filters');
